@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The KiNg 313 — المواقع</title>
+<meta name="description" content="فهرس مواقع The KiNg 313 Designers: Finder، Tools، ووظيفة. استوديو تصميم معماري وديكور في الإسكندرية والقاهرة.">
+<meta name="theme-color" content="#0B0A08">
+<meta property="og:title" content="The KiNg 313 — المواقع">
+<meta property="og:description" content="تلات مواقع بنيناها: Finder، Tools، ووظيفة.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0A08'/%3E%3Cpath d='M32 10l7 22-7 22-7-22z' fill='%23E9B949'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0B0A08;
+    --bg-2:#100E0A;
+    --ink:#F8F3E6;
+    --muted:#A99F8C;
+    --dim:#8A7F6C;
+    --gold:#E9B949;
+    --gold-2:#B07C22;
+    --lime:#D8FF4A;
+    --line:rgba(233,185,73,.15);
+    --line-soft:rgba(233,185,73,.08);
+    --sans:'Alexandria',system-ui,'Segoe UI',Tahoma,Arial,sans-serif;
+    --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+    --pad:clamp(20px,5vw,72px);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:var(--sans);font-weight:400;line-height:1.6;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{width:100%;max-width:1240px;margin-inline:auto;padding-inline:var(--pad)}
+  .mono{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+
+  /* ---------- backdrop ---------- */
+  .bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+  .bg::before{
+    content:"";position:absolute;inset:-25% -10% auto -10%;height:125vh;
+    background:
+      radial-gradient(48% 44% at 82% 6%, rgba(233,185,73,.15), transparent 70%),
+      radial-gradient(44% 40% at 8% 66%, rgba(176,124,34,.10), transparent 72%),
+      radial-gradient(34% 30% at 94% 92%, rgba(216,255,74,.045), transparent 70%);
+  }
+  .bg::after{
+    content:"";position:absolute;inset:0;
+    background-image:
+      linear-gradient(to right, rgba(233,185,73,.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(233,185,73,.04) 1px, transparent 1px);
+    background-size:108px 108px;
+    mask-image:radial-gradient(130% 95% at 76% 0%, #000 0%, transparent 74%);
+    -webkit-mask-image:radial-gradient(130% 95% at 76% 0%, #000 0%, transparent 74%);
+  }
+  .grain{
+    position:fixed;inset:0;z-index:3;pointer-events:none;opacity:.05;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* ---------- top bar ---------- */
+  .bar{
+    position:relative;z-index:4;
+    display:flex;align-items:center;justify-content:space-between;gap:18px;
+    padding-block:24px;border-bottom:1px solid var(--line-soft);
+  }
+  .brand{display:flex;align-items:baseline;gap:12px}
+  .brand-mark{font-weight:800;font-size:15px;letter-spacing:.01em;direction:ltr;unicode-bidi:isolate}
+  .brand-mark b{color:var(--gold)}
+  .brand-sub{
+    font-family:var(--mono);font-size:9px;letter-spacing:.32em;color:var(--dim);
+    text-transform:uppercase;padding-inline-start:12px;border-inline-start:1px solid var(--line);
+  }
+  nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,28px)}
+  nav a{
+    font-size:12.5px;color:var(--muted);padding-block:4px;
+    border-bottom:1px solid transparent;transition:color .25s,border-color .25s;
+  }
+  nav a:hover{color:var(--ink);border-color:var(--gold)}
+  nav .gh{font-family:var(--mono);font-size:11px;letter-spacing:.08em;direction:ltr}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;z-index:2;padding-block:clamp(44px,7.5vh,86px) clamp(48px,8vh,96px)}
+  .hero-grid{
+    display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);
+    gap:clamp(30px,5vw,64px);align-items:start;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;margin:0 0 clamp(22px,3.4vw,34px);
+    font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;color:var(--muted);
+    text-transform:uppercase;direction:ltr;unicode-bidi:isolate;
+  }
+  .dot{
+    width:7px;height:7px;border-radius:50%;background:var(--gold);
+    box-shadow:0 0 0 0 rgba(233,185,73,.45);animation:pulse 3.4s ease-out infinite;
+  }
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(233,185,73,.45)}
+    70%{box-shadow:0 0 0 12px rgba(233,185,73,0)}
+    100%{box-shadow:0 0 0 0 rgba(233,185,73,0)}
+  }
+  h1{
+    margin:0;font-size:clamp(32px,4.6vw,72px);font-weight:800;
+    line-height:1.12;letter-spacing:-.025em;
+  }
+  h1 em{
+    display:block;font-style:normal;padding-bottom:.06em;
+    background:linear-gradient(96deg,#F8F3E6 2%,var(--gold) 44%,var(--gold-2) 98%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .lead{
+    margin:clamp(22px,3vw,30px) 0 0;max-width:50ch;
+    font-size:clamp(14px,1.4vw,16.5px);font-weight:300;line-height:1.95;color:var(--muted);
+  }
+  .lead strong{color:var(--ink);font-weight:600}
+  .hero-meta{
+    display:flex;flex-wrap:wrap;align-items:center;
+    margin-top:clamp(28px,4vw,40px);
+    font-family:var(--mono);font-size:10px;letter-spacing:.15em;color:var(--dim);
+    text-transform:uppercase;
+  }
+  .hero-meta span{padding-inline:14px}
+  .hero-meta span:first-child{padding-inline-start:0}
+  .hero-meta span+span{border-inline-start:1px solid var(--line)}
+  .cta{
+    display:inline-flex;align-items:center;gap:11px;margin-top:clamp(26px,3.4vw,38px);
+    font-size:13px;font-weight:600;color:var(--ink);
+    padding:13px 20px;border:1px solid var(--line);border-radius:999px;
+    background:linear-gradient(180deg,rgba(233,185,73,.09),rgba(233,185,73,.015));
+    transition:border-color .3s,background .3s,transform .3s;
+  }
+  .cta:hover{border-color:rgba(233,185,73,.55);background:rgba(233,185,73,.12);transform:translateY(-2px)}
+  .cta span{color:var(--gold);font-size:15px;line-height:1}
+
+  /* sheet index panel */
+  .sheet-wrap{align-self:start;width:100%}
+  .sheet-cap{
+    display:flex;align-items:center;gap:12px;margin:0 0 12px;
+    font-family:var(--mono);font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:rgba(138,127,108,.85);
+  }
+  .sheet-cap i{flex:1;height:1px;background:var(--line)}
+  .sheet{
+    border:1px solid var(--line);border-radius:2px;
+    padding:clamp(16px,2vw,22px);background:linear-gradient(180deg,rgba(255,255,255,.018),rgba(255,255,255,0));
+    position:relative;
+  }
+  .sheet::before,.sheet::after{
+    content:"";position:absolute;width:9px;height:9px;border:1px solid rgba(233,185,73,.5);
+  }
+  .sheet::before{top:-1px;left:-1px;border-width:1px 0 0 1px}
+  .sheet::after{bottom:-1px;right:-1px;border-width:0 1px 1px 0}
+  .sheet-head{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding-bottom:12px;border-bottom:1px solid var(--line-soft);
+  }
+  .sheet ol{list-style:none;margin:0;padding:0}
+  .sheet li{border-bottom:1px solid var(--line-soft)}
+  .sheet li:last-child{border-bottom:0}
+  .sheet li a{
+    display:grid;grid-template-columns:46px 1fr auto;align-items:center;gap:12px;
+    padding-block:12px;transition:color .3s;
+  }
+  .sheet li a:hover .nm{color:var(--gold)}
+  .sheet .sn{font-family:var(--mono);font-size:10px;color:var(--dim);letter-spacing:.06em;white-space:nowrap}
+  .sheet .nm{font-size:13.5px;font-weight:600;transition:color .3s;direction:ltr;text-align:start}
+  .sheet .st{font-family:var(--sans);font-size:10.5px;color:var(--dim);font-weight:300}
+  .sheet-note{
+    margin:14px 0 0;font-size:11.5px;line-height:1.85;font-weight:300;color:var(--dim);
+  }
+  .sheet-foot{
+    margin-top:14px;padding-top:12px;border-top:1px solid var(--line-soft);
+    font-family:var(--mono);font-size:9px;letter-spacing:.14em;color:rgba(122,111,94,.85);
+    text-transform:uppercase;display:flex;justify-content:space-between;gap:10px;
+  }
+
+  /* ---------- sites ---------- */
+  .sites{position:relative;z-index:2;padding-bottom:clamp(50px,7vw,90px)}
+  .sec-head{
+    display:grid;grid-template-columns:1fr auto;align-items:start;gap:10px 14px;
+    padding-block:clamp(30px,4.4vw,48px) clamp(18px,2.6vw,26px);
+    border-top:1px solid var(--line);
+  }
+  .sec-head h2{grid-column:1;margin:0;font-size:clamp(24px,3.2vw,36px);font-weight:800;letter-spacing:-.01em}
+  .sec-head p{grid-column:1;margin:4px 0 0;color:var(--muted);font-weight:300;font-size:14px}
+  .sec-head .mono{grid-column:2;grid-row:1 / span 2}
+
+  .list{display:flex;flex-direction:column;border-bottom:1px solid var(--line)}
+  .site{
+    position:relative;display:grid;
+    grid-template-columns:clamp(54px,5.6vw,84px) minmax(0,.9fr) minmax(0,1.3fr) clamp(44px,4.2vw,54px);
+    grid-template-areas:"num head desc go";
+    gap:clamp(16px,2.4vw,32px);
+    align-items:start;
+    padding-block:clamp(24px,3.2vw,38px);
+    border-top:1px solid var(--line);transition:background .45s;
+  }
+  .site::after{
+    content:"";position:absolute;inset-inline:0;top:-1px;height:1px;
+    background:linear-gradient(90deg,transparent,var(--gold),transparent);
+    transform:scaleX(0);transform-origin:right;transition:transform .6s cubic-bezier(.2,.7,.2,1);
+  }
+  .site:hover::after,.site:focus-visible::after{transform:scaleX(1)}
+  .site:hover{background:linear-gradient(270deg,rgba(233,185,73,.055),transparent 62%)}
+  .site:focus-visible{outline:1px solid rgba(233,185,73,.6);outline-offset:6px}
+
+  .num{
+    grid-area:num;font-family:var(--mono);font-size:clamp(12px,1.3vw,14px);font-weight:500;color:var(--dim);
+    padding-top:4px;letter-spacing:.08em;transition:color .35s;
+  }
+  .site:hover .num{color:var(--gold)}
+  .num i{display:block;width:24px;height:1px;margin-top:12px;background:var(--line)}
+
+  .head{grid-area:head;min-width:0}
+  .desc{grid-area:desc;min-width:0;padding-top:2px}
+
+  .tag{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);
+  }
+  .tag::before{content:"";width:5px;height:5px;border-radius:1px;background:var(--accent,var(--gold))}
+  .site h3{
+    margin:12px 0 0;font-size:clamp(24px,2.9vw,36px);font-weight:800;line-height:1.14;
+    letter-spacing:-.01em;display:flex;align-items:baseline;justify-content:flex-end;
+    gap:12px;flex-wrap:wrap;direction:ltr;
+  }
+  .site h3 .ar{font-size:.5em;font-weight:600;color:var(--muted)}
+  .site p{
+    margin:0;max-width:46ch;color:var(--muted);font-weight:300;
+    font-size:clamp(13px,1.25vw,14.5px);line-height:1.9;
+  }
+  .facts{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+  .facts span{
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;color:var(--muted);
+    padding:5px 9px;border:1px solid var(--line);border-radius:4px;background:rgba(255,255,255,.014);
+  }
+  .url{
+    display:inline-block;margin-top:14px;font-family:var(--mono);font-size:10px;
+    color:var(--dim);direction:ltr;unicode-bidi:isolate;
+  }
+  .go{
+    grid-area:go;align-self:center;display:grid;place-items:center;
+    width:clamp(38px,3.8vw,48px);height:clamp(38px,3.8vw,48px);
+    border:1px solid var(--line);border-radius:50%;color:var(--gold);font-size:15px;
+    transition:background .35s,border-color .35s,transform .45s;
+  }
+  .site:hover .go{background:var(--gold);border-color:var(--gold);color:#0B0A08;transform:rotate(45deg)}
+
+  /* ---------- band ---------- */
+  .band{position:relative;z-index:2;border-block:1px solid var(--line);overflow:hidden;background:var(--bg-2)}
+  .band-inner{padding-block:clamp(26px,3.6vw,40px) 6px}
+  .band p{margin:0;font-size:clamp(13px,1.3vw,14.5px);color:var(--muted);font-weight:300;max-width:66ch}
+  .band p b{color:var(--ink);font-weight:600;direction:ltr;unicode-bidi:isolate}
+  .marquee{overflow:hidden;padding-block:clamp(16px,2.4vw,26px) clamp(20px,3vw,30px);
+    mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+  .marquee div{display:flex;width:max-content;animation:slide 52s linear infinite;direction:ltr}
+  .marquee span{
+    font-family:var(--mono);font-size:clamp(12px,1.9vw,19px);letter-spacing:.22em;
+    color:transparent;-webkit-text-stroke:1px rgba(233,185,73,.32);
+    white-space:nowrap;padding-inline-end:26px;text-transform:uppercase;
+  }
+  .marquee span:nth-child(2n){-webkit-text-stroke:0;color:rgba(233,185,73,.45)}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ---------- footer ---------- */
+  .foot{position:relative;z-index:2;padding-block:clamp(30px,4.4vw,46px)}
+  .foot .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+  .foot .brand-mark{font-size:13px}
+  .foot .mono{font-size:9.5px}
+  .foot a.mono:hover{color:var(--gold)}
+
+  /* ---------- reveal ---------- */
+  .js .reveal{opacity:0;transform:translateY(22px)}
+  .js .reveal.in{opacity:1;transform:none;transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+  .js .list .reveal.in:nth-of-type(2){transition-delay:.08s}
+  .js .list .reveal.in:nth-of-type(3){transition-delay:.16s}
+
+  /* ---------- tablet / mobile ---------- */
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr;gap:clamp(26px,5vw,40px)}
+    .sheet-wrap{order:2}
+    .hero-copy{order:1}
+  }
+  @media (max-width:980px){
+    .site{
+      grid-template-columns:clamp(48px,7vw,64px) minmax(0,1fr) auto;
+      grid-template-areas:"num head go" "num desc go";
+      gap:4px clamp(14px,2.4vw,22px);
+    }
+    .site p{max-width:56ch}
+  }
+  @media (max-width:720px){
+    .bar{padding-block:18px}
+    nav a:first-child{display:none}
+    .hero{padding-block:36px 52px}
+    h1{font-size:clamp(31px,8.6vw,44px)}
+    .sec-head{grid-template-columns:1fr}
+    .sec-head .mono{grid-row:auto;grid-column:1;order:-1;margin-bottom:6px}
+    .site{grid-template-columns:1fr auto;grid-template-areas:"num go" "head go" "desc go";gap:6px 14px;padding-block:22px}
+    .num{padding-top:0;font-size:10px;letter-spacing:.14em}
+    .num i{display:none}
+    .site h3{font-size:clamp(25px,7.4vw,32px);gap:9px;margin-top:8px;justify-content:flex-start}
+    .site p{margin-top:2px}
+    .facts{margin-top:12px}
+    .url{margin-top:12px;word-break:break-all}
+    .sheet{padding:16px}
+    .sheet-cap{margin-bottom:10px}
+    .marquee span{font-size:12px;letter-spacing:.16em}
+    .foot .wrap{gap:10px 18px}
+    .foot .brand-mark{width:100%}
+    .foot a.mono{display:none}
+    .foot .mono:last-child{margin-inline-start:auto}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .marquee div,.dot{animation:none}
+    .js .reveal{opacity:1;transform:none}
+    *{transition-duration:.01ms !important}
+  }
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="bar wrap">
+  <a class="brand" href="/" aria-label="The KiNg 313">
+    <span class="brand-mark">The Ki<b>N</b>g 313</span>
+    <span class="brand-sub">Designers</span>
+  </a>
+  <nav>
+    <a href="#sites">المواقع</a>
+    <a class="gh" href="https://github.com/the-king-313" target="_blank" rel="noopener">GitHub ↗</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> The KiNg 313 — Design &amp; Build</p>
+        <h1>بنبني أدوات<em>الناس بتستخدمها</em></h1>
+        <p class="lead">
+          استوديو <strong>تصميم معماري وديكور</strong> في الإسكندرية والقاهرة.
+          بنرسم الخطوط الأول، وبعدين بنبني المواقع بنفس الدقة.
+          دي التلاتة اللي شغالين على النت دلوقتي.
+        </p>
+        <div class="hero-meta">
+          <span>03 Sites</span>
+          <span>Alexandria · Cairo</span>
+          <span>2026</span>
+        </div>
+        <a class="cta" href="#sites">اتفرج على المواقع <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <div class="sheet-wrap">
+        <p class="sheet-cap"><span>Fig. 01</span><i></i></p>
+        <aside class="sheet" aria-label="فهرس المواقع">
+          <div class="sheet-head">
+            <span class="mono">Sheet Index</span>
+            <span class="mono">03 / 03</span>
+          </div>
+          <ol>
+            <li><a href="#finder"><span class="sn">A-01</span><span class="nm">Finder</span><span class="st">أدوات</span></a></li>
+            <li><a href="#tools"><span class="sn">A-02</span><span class="nm">Tools</span><span class="st">دليل</span></a></li>
+            <li><a href="#wazefa"><span class="sn">A-03</span><span class="nm">Wazefa</span><span class="st">وظائف</span></a></li>
+          </ol>
+          <p class="sheet-note">التلاتة بيحدّثوا نفسهم كل يوم: القوائم، الوظائف، وتقييمات GitHub.</p>
+          <div class="sheet-foot"><span>31.2001 N / 29.9187 E</span><span>ALX · CAI</span></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="sites" id="sites">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="mono">01 / Index</span>
+        <h2>المواقع</h2>
+        <p>تلات مواقع، كل واحد بيعمل حاجة واحدة وبيعملها كويس. اضغط وادخل.</p>
+      </div>
+
+      <div class="list">
+        <a class="site reveal" id="finder" href="https://the-king-313.github.io/finder/" target="_blank" rel="noopener" style="--accent:#E9B949">
+          <span class="num">01<i></i></span>
+          <div class="head">
+            <span class="tag">أدوات مفتوحة المصدر</span>
+            <h3>Finder <span class="ar">فايندر</span></h3>
+          </div>
+          <div class="desc">
+            <p>اكتب محتاج إيه بالعربي أو الإنجليزي — أو الصق جزء من الكود — وهو يرشّحلك أنسب أداة مفتوحة المصدر ومجانية. آلاف الأدوات، والقائمة بتكبر كل يوم.</p>
+            <div class="facts">
+              <span>مفتوح المصدر</span> <span>من غير تسجيل</span> <span>الترشيح جوه المتصفح</span>
+            </div>
+            <span class="url">the-king-313.github.io/finder</span>
+          </div>
+          <span class="go" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="site reveal" id="tools" href="https://the-king-313.github.io/tools/" target="_blank" rel="noopener" style="--accent:#C08A2E">
+          <span class="num">02<i></i></span>
+          <div class="head">
+            <span class="tag">دليل أدوات</span>
+            <h3>Tools <span class="ar">تولز</span></h3>
+          </div>
+          <div class="desc">
+            <p>أدوات مفتوحة المصدر هتحتاجها في شغلك: المونتاج والموشن، تصميم المواقع، التطبيقات، التصميم، وأمان المواقع — مقسّمة بالأقسام وبتقييمات GitHub حقيقية.</p>
+            <div class="facts">
+              <span>5 أقسام</span> <span>تقييمات GitHub حقيقية</span> <span>بتتحدث كل يوم</span>
+            </div>
+            <span class="url">the-king-313.github.io/tools</span>
+          </div>
+          <span class="go" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="site reveal" id="wazefa" href="https://wazefa-eg.github.io/" target="_blank" rel="noopener" style="--accent:#D8FF4A">
+          <span class="num">03<i></i></span>
+          <div class="head">
+            <span class="tag">وظائف</span>
+            <h3>Wazefa <span class="ar">وظيفة</span></h3>
+          </div>
+          <div class="desc">
+            <p>وظائف النهاردة في القاهرة والإسكندرية: عنوان الوظيفة، اسم الشركة، ومكانها — وكل وظيفة معاها لينك إعلانها الأصلي للتقديم.</p>
+            <div class="facts">
+              <span>القاهرة والإسكندرية</span> <span>بتتحدث كل يوم</span> <span>من وظّف وفرصنا</span>
+            </div>
+            <span class="url">wazefa-eg.github.io</span>
+          </div>
+          <span class="go" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap band-inner">
+      <p><b>Grey Stone Production</b> — تنظيم معارض وأحداث وأزياء، من نفس الاستوديو اللي بيرسم ويبني.</p>
+    </div>
+    <div class="marquee" aria-hidden="true">
+      <div>
+        <span>Grey Stone Production</span><span>·</span><span>The KiNg 313 Designers</span><span>·</span><span>Alexandria</span><span>·</span><span>Cairo</span><span>·</span>
+        <span>Grey Stone Production</span><span>·</span><span>The KiNg 313 Designers</span><span>·</span><span>Alexandria</span><span>·</span><span>Cairo</span><span>·</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="brand-mark">The Ki<b>N</b>g 313</span>
+    <span class="mono">Designers — Alexandria · Cairo</span>
+    <a class="mono" href="https://github.com/the-king-313" target="_blank" rel="noopener">GitHub ↗</a>
+    <span class="mono">© 2026</span>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      els.forEach(function(el){ el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {rootMargin:'0px 0px -10% 0px', threshold:.06});
+    els.forEach(function(el){ io.observe(el); });
+  })();
+</script>
+</body>
+</html>

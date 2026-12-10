@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.theking313.finder",
+      "sha256_cert_fingerprints": [
+        "9E:2C:4E:C7:47:26:CF:58:D5:B5:24:0A:57:19:23:41:10:94:E4:0C:38:82:65:48:9E:E7:98:1E:BD:AD:C8:E2"
+      ]
+    }
+  }
+]
